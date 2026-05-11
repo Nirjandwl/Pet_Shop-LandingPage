@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300;0,400;0,600;0,700;0,800;0,900;1,300;1,500&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Rubik', sans-serif;
+}
+.headerr {
+    background-color: #5941914b;
+}
+.container {
+    width: 650px;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items:center;
+    list-style: none;
+    width:1200px;
+    margin-top: 27px;
+    margin-left: -262px;
+}
+
+.sticky {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.nav-head {
+    font-size: 36px;
+    font-weight: 400;
+    color: #283B40;
+}
+a {
+    text-decoration: none;
+}
+.bold-text {
+    font-size: 48px;
+    font-weight: 600;
+}
+.heading {
+    font-size: 64px;
+    font-weight: 400;
+    color: #283C40;
+    width: 650px;
+    margin-bottom: 130px;
+}
+
+.nav2fix{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    background-image: url(https://img.freepik.com/free-vector/abstract-neon-lights-background-design_52683-44643.jpg?auto=format&fit=crop&w=315&h=220);
+}
+
+.ok{
+    display: none;
+}
+.icon2 {
+    font-size: 40px;
+    margin-top: 23px;
+    display: inline-block;
+    color: rgb(136, 30, 35);
+    background-color: aqua;
+    border-radius: 15%;
+    padding: 10px;
+}
+.icon2:hover{
+    background-color: #5aad7d;
+}
+.cross {
+    width: 50px;
+    height: 50px;
+    display: none;
+}
+
+.head-part {
+    margin: 0 auto;
+    width: 1580px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.pink-circle {
+    position: absolute;
+    bottom: 26px;
+    right: -158px;
+    width: 944px;
+    height: 944px;
+    background-color: #F2968F;
+    border-radius: 50%;
+    z-index: -100;
+}
+
+.pos {
+    position: relative;
+}
+.head-circle {
+    position: absolute;
+    top: 0px;
+    left: 60px;
+    width: 560px;
+    height: 560px;
+    left:-100px;
+    top: -186px;
+    background-color: #DEC1E9;
+    border-radius: 50%;
+    z-index: -100;
+}
+
+.img-dog {
+    margin-top: -86px;
+}
+
+.bottom {
+    
+    padding-top: 28px;
+    padding-bottom: 30px;
+    padding-left: 190px;
+    padding-right: 190px;
+    background-color: #F2968F;
+    font-size: 48px;
+    font-weight: 400;
+    color: #fcfcfc;
+    border-radius: 100px;
+}
+
+
+.bottom:hover {
+    background-color: #531c68;
+}
+.menu {
+    width: 80px;
+    height: 80px;
+    display: none;
+    position: fixed;
+    top: 40px;
+    right: 100px;
+    z-index: 1000000;
+    background-color: #F2968F;
+    padding: 15px;
+    border-radius: 50%;
+}
+.menu:hover {
+    cursor: pointer;
+}
+
+.border {
+    border: 5px #F2968F;
+    z-index: 1000;
+    width: 100%;
+}

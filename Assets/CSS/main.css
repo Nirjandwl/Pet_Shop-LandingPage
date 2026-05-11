@@ -1,0 +1,263 @@
+.main {
+    background-color: rgba(152, 147, 155, 0.288);
+    overflow: hidden;
+}
+.con-name {
+    width: 612px;
+    margin-top: 82px;
+    margin-bottom: 0;
+    margin-right: auto;
+    margin-left: auto;
+}
+.rel {
+    position: relative;
+    height: 450px;
+}
+
+.div-pos {
+    position: absolute;
+}
+.mid{
+    position: absolute;
+    margin-top: 20px;
+    width: 200px;
+    height: 400px;
+}
+.dog-cir {
+    position: absolute;
+    width: 444px;
+    height: 444px;
+    left:-92px;
+    top: -42px;
+    background: #C1CCE9;
+    box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 100%;
+    z-index: -100;
+}
+
+.text {
+    position: absolute;
+    width: 1073px;
+    height: 140px;
+    left:14px;
+    top: 240px;
+    background: #DEC1E9;
+    box-shadow: 6px 2px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 78px;
+    z-index: -100;
+}
+
+
+.about {
+    position: absolute;
+    top: 116px;
+    right: -542px;
+    font-size: 64px;
+    font-weight: 600;
+    color: #283B40;
+}
+
+.para-intro {
+    font-size: 36px;
+    font-weight: 400;
+    color: #283B40;
+    position: absolute;
+    top: 257px;
+    left: 294px;
+    width: 613px;
+}
+
+
+.container2 {
+    width: 1630px;
+    margin-top: 42px;
+    margin-bottom: 0;
+    margin-right: auto;
+    margin-left: auto;
+}
+.one {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 162px;
+    height: 162px;
+    position: absolute;
+    left: 10px;
+    top: 10px;
+}
+
+
+.num-1 {
+    color: #F9F9F9;
+    font-size: 140px;
+    font-weight: 400;
+    position: absolute;
+}
+
+.para-head {
+    color: #283B40;
+    font-size: 64px;
+    font-weight: 400;
+}
+
+.para1 {
+    color: #283B40;
+    font-size: 32px;
+    font-weight: 400px;
+    width: 772px;
+    margin-top: 20px;
+}
+
+.flex-box {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.para2 {
+    color: #283B40;
+    font-size: 32px;
+    font-weight: 400px;
+    margin-top: 20px;
+    width: 769px;
+}
+
+.two {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 162px;
+    height: 162px;
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    background: #7383D9;
+    box-shadow: 2px 4px 4px rgba(0, 0, 0, 0.250);
+    border-radius: 100%;
+}
+
+
+.num-2 {
+    color: #F9F9F9;
+    font-size: 140px;
+    font-weight: 400;
+    position: absolute;
+}
+
+
+.para3 {
+    color: #283B40;
+    font-size: 32px;
+    font-weight: 400px;
+    margin-top: 20px;
+    width: 732px;
+}
+
+.img-container {
+    width: 700px;
+    height: 700px;
+    position: relative;
+}
+
+
+.number-three {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    width: 162px;
+    height: 162px;
+    background: #C97E54;
+    box-shadow: 2px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 100%;
+}
+
+
+
+.image3 {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+.num3{
+    color: #F9F9F9;
+    font-size: 140px;
+    font-weight: 400;
+}
+
+.col {
+    background-color: rgba(145, 151, 156, 0.247);
+}
+.container-ani {
+    width: 1435px;
+    margin: 0 auto;
+    position: relative;
+}
+
+
+
+.card{
+    width: 414px;
+    background-color: #FCFCFC;
+    padding-bottom: 20px;
+    border-radius: 16px;
+    margin-bottom: 60px;
+}
+
+.list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    width: 379px;
+}
+.ani-name {
+    font-size: 36px;
+    font-weight: 600;
+    color: #2B2B2E;
+}
+.time {
+    font-size: 20px;
+    font-weight: 500;
+    color:#2B2B2E;
+    
+}
+.pet-name {
+    font-size: 20px;
+    font-weight: 400;
+    color:  #2B2B2E;
+    
+}
+.cir-pet1 {
+    background-color: rgba(197, 71, 92, 0.24);
+    width: 300px;
+    height: 300px;
+    border-radius: 100%;
+    position: absolute;
+    top: 14%;
+    left: 58%;
+    z-index: -100;
+}
+
+.cir-pet2 {
+    background-color: rgba(82, 61, 94, 0.24);
+    width: 250px;
+    height: 250px;
+    border-radius: 100%;
+    position: absolute;
+    top: 52%;
+    left: 53%;
+    z-index: -100;
+}
+
+.card2 {
+    width: 414px;
+    background-color: #FCFCFC;
+    padding-bottom: 20px;
+    border-radius: 16px;
+    margin-bottom: 60px;
+}

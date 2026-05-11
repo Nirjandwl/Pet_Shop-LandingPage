@@ -1,0 +1,124 @@
+.footer-container {
+    width: 612px;
+    margin-top: 82px;
+    margin-bottom: 0;
+    margin-right: auto;
+    margin-left: auto;
+    position: relative;
+}
+.footer-height {
+    height: 795px;
+}
+
+.blue-cir {
+    width: 444px;
+    height: 444px;
+    position: absolute;
+    left:-218px;
+    top: -7px;
+    background: #C1CCE9;
+    box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.square {
+    position: absolute;
+    left:-167px;
+    top: 240px;
+    background: #DEC1E9;
+    box-shadow: 6px 2px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 78px;
+    z-index: 50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 20px 20px 300px;
+}
+.last-paragraph {
+    font-size: 36px;
+    font-weight: 400;
+    color: #283B40;
+    width: 806px;
+}
+.h1{
+    position: absolute;
+    top: 135px;
+    left: 241px;
+    font-size: 64px;
+    font-weight: 600;
+    color: #283B40;
+}
+.dg-img {
+    position: relative;
+    z-index: 1000;
+}
+.box {
+    border: 5px solid rgb(177, 59, 79);
+    padding: 40px 156px 40px 15px;
+    border-radius: 20px;
+}
+.information {
+    width: 1323px;
+    margin-top: -284px;
+    margin-bottom: 0;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+
+
+.las-paragraph{
+    font-size: 30px;
+}
+.margintop {
+    margin-top: 55px;
+}
+.unknown-num {
+    font-size: 30px;
+    font-weight: 600;
+}
+.last-btn {
+    font-size: 40px;
+    background-color: #F2968F;
+    padding: 20px 129px 20px 129px;
+    color: white;
+    margin-top: 40px;
+    display: inline-block;
+}
+
+.last {
+    width: 1323px;
+    margin-top: 74px;
+    margin-bottom: 0;
+    margin-right: auto;
+    margin-left: auto;
+}
+.last-container {
+    width: 1920px;
+    margin-top: 64px;
+    margin-bottom: 0;
+    margin-right: auto;
+    margin-left: auto;
+    background-color: #BF5E57;
+    height: 75px;
+}
+.last-width {
+    width: 1760px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+.last-bcolor {
+    background-color: #BF5E57;
+    color: white;
+    font-size: 20px;
+}
+.margin-para {
+    margin-top: 20px;
+    font-size: 30px;
+    margin-left: 470px;
+}
